@@ -9,7 +9,6 @@
 
 <body>
 
-    <!-- Navbar -->
     <header class="navbar">
         <div class="logo">
             🎓 SCHOLARSHIP<br>
@@ -17,33 +16,24 @@
         </div>
 
         <nav>
-            <a href="#">Home</a>
+            <a href="/index">Home</a>
             <a href="/about">About</a>
             <a href="/schema">Schemes</a>
             <a href="/contact">Contact</a>
-
-            <a href="/admin_login">Admin</a>
-
-
+            <a href="/admin">Admin</a>
         </nav>
     </header>
 
-    <!-- Hero Section -->
     <section class="hero">
         <div class="overlay">
             <h1>No Nation Can Prosper In<br>Life Without Education</h1>
 
             <div class="hero-buttons">
-
-
-
-                <a href="schema.html" class="btn yellow">View Schemes</a>
+                <a href="/schema" class="btn yellow">View Schemes</a>
             </div>
         </div>
     </section>
 
-
-    <script src="{{ url_for('static', filename='js/index.js') }}"></script>
 </body>
 
 </html>
