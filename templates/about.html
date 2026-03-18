@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About | Scholarship System</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: black;
+            color: white;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        .navbar a:hover {
+            color: yellow;
+        }
+
+        /* Background */
+        .about-section {
+            height: 90vh;
+            background: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b') no-repeat center;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .overlay {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 40px;
+            border-radius: 10px;
+            color: white;
+            width: 70%;
+            text-align: center;
+        }
+
+        .overlay h1 {
+            margin-bottom: 20px;
+        }
+
+        .overlay p {
+            line-height: 1.6;
+        }
+
+        .features {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+
+        .feature-box {
+            width: 30%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <h3>🎓 Scholarship System</h3>
+
+        <nav>
+            <a href="/index">Home</a>
+            <a href="/about">About</a>
+            <a href="#">Schemes</a>
+            <a href="/contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section class="about-section">
+
+        <div class="overlay">
+
+            <h1>About Scholarship Management System</h1>
+
+            <p>
+                The Scholarship Management System is developed to help students apply for scholarships easily.
+                It provides a digital platform where students can register, login and submit their application online.
+            </p>
+
+            <p>
+                This system reduces manual work and ensures transparency in the scholarship process.
+                Admin can verify and manage all student applications efficiently.
+            </p>
+
+            <!-- Features -->
+            <div class="features">
+
+                <div class="feature-box">
+                    <h3>🎓 Easy Apply</h3>
+                    <p>Students can apply for scholarships online without paperwork.</p>
+                </div>
+
+                <div class="feature-box">
+                    <h3>🔐 Secure System</h3>
+                    <p>Student data is सुरक्षित and managed through backend database.</p>
+                </div>
+
+                <div class="feature-box">
+                    <h3>⚡ Fast Process</h3>
+                    <p>Application and verification process is quick and efficient.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Scholarship Application</title>
+    <script>
+        // 🔒 Login check FIRST
+        if (localStorage.getItem("isLoggedIn") !== "true") {
+            window.location.replace("login.html");
+        }
+    </script>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right,
+                    rgba(106, 27, 154, 0.7),
+                    rgba(253, 216, 53, 0.7));
+        }
+
+
+        .form-box {
+            width: 400px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: green;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-box">
+        <h2>Scholarship Application</h2>
+
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="text" placeholder="Mobile Number" required>
+            <input type="date" required>
+
+            <select required>
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+
+            <input type="text" placeholder="Course Name" required>
+            <input type="text" placeholder="College Name" required>
+
+            <input type="number" placeholder="Annual Family Income" required>
+
+            <select required>
+                <option value="">Select Category</option>
+                <option>General</option>
+                <option>OBC</option>
+                <option>SC</option>
+                <option>ST</option>
+            </select>
+
+            <input type="file" required>
+
+            <button type="submit">Apply Scholarship</button>
+        </form>
+    </div>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Register | Scholarship Management System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/register.css') }}">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            🎓 SCHOLARSHIP<br>
+            <span>MANAGEMENT SYSTEM</span>
+        </div>
+        <nav>
+            
+            <a href="/login">Login</a>
+            <a href="/register" class="active">Register</a>
+        </nav>
+    </header>
+
+    <section class="form-section">
+        <div class="form-box">
+            <h2>Student Registration</h2>
+
+            <form method="POST" action='/register'>
+            
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="mobileno" id="mobileno" placeholder="Mobile Number" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <input type="password" id="password" placeholder="Confirm Password" required>
+
+                <button type="submit">Register</button>
+            </form>
+
+            <p>
+                Already Registered?
+                <a href="/login">Login Here</a>
+            </p>
+        </div>
+    </section>
+    <script src="{{ url_for('static', filename='js/register.js') }}"></script>
+</body>
+
+</html>

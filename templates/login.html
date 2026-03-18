@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login | Scholarship Management System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+</head>
+
+<body>
+
+    <!-- Navbar (Same as Index Page) -->
+    <header class="navbar">
+        <div class="logo">
+            🎓 SCHOLARSHIP<br>
+            <span>MANAGEMENT SYSTEM</span>
+        </div>
+
+        <nav>
+    
+            <a href="#">About</a>
+            <a href="#">Schemes</a>
+            <a href="#">Contact</a>
+            <a href="/login" class="active">Login</a>
+        </nav>
+    </header>
+
+    <!-- Login Section -->
+    <section class="login-section">
+        <div class="login-box">
+            <h2>Student Login</h2>
+
+            <form method="POST" action="/login">
+
+                <input type="email" id="email" name="email" placeholder="Enter Email" required>
+                <input type="password" id="password" name="password" placeholder="Enter Password" required>
+
+
+
+                <button type="submit">Login</button>
+
+            </form>
+
+            <p>
+                New Student?
+                <a href="/register">Register Here</a>
+
+            </p>
+        </div>
+    </section>
+    <script src="{{ url_for('static', filename='js/login.js') }}"></script>
+</body>
+
+</html>

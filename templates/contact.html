@@ -1,0 +1,143 @@
+<<!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Contact | Scholarship System</title>
+
+        <style>
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+            }
+
+            /* Navbar */
+            .navbar {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 15px 40px;
+                background: black;
+                color: white;
+            }
+
+            .navbar a {
+                color: white;
+                text-decoration: none;
+                margin: 0 15px;
+            }
+
+            .navbar a:hover {
+                color: yellow;
+            }
+
+            /* Background */
+            .contact-section {
+                height: 90vh;
+                background: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1') no-repeat center;
+                background-size: cover;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .overlay {
+                background: rgba(0, 0, 0, 0.6);
+                padding: 30px;
+                border-radius: 10px;
+                color: white;
+                display: flex;
+                gap: 30px;
+            }
+
+            /* Left Info */
+            .contact-info {
+                width: 250px;
+            }
+
+            .contact-info h3 {
+                margin-bottom: 15px;
+            }
+
+            .contact-info p {
+                margin: 10px 0;
+            }
+
+            /* Form */
+            .contact-form {
+                background: white;
+                padding: 20px;
+                border-radius: 8px;
+                color: black;
+                width: 300px;
+            }
+
+            .contact-form input,
+            .contact-form textarea {
+                width: 100%;
+                padding: 10px;
+                margin: 8px 0;
+            }
+
+            .contact-form button {
+                width: 100%;
+                padding: 10px;
+                background: #6a1b9a;
+                color: white;
+                border: none;
+                cursor: pointer;
+            }
+
+            .contact-form button:hover {
+                background: #4a148c;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <!-- Navbar -->
+        <header class="navbar">
+            <h3>🎓 Scholarship System</h3>
+
+            <nav>
+                <a href="/index">Home</a>
+                <a href="#">About</a>
+                <a href="#">Schemes</a>
+                <a href="/contact">Contact</a>
+            </nav>
+        </header>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+
+            <div class="overlay">
+
+                <!-- Left Info -->
+                <div class="contact-info">
+                    <h3>Contact Info</h3>
+                    <p>📍 Latur, Maharashtra</p>
+                    <p>📞 +91 7276828199</p>
+                    <p>📧 scholarship@gmail.com</p>
+                </div>
+
+                <!-- Form -->
+                <div class="contact-form">
+                    <h3>Send Message</h3>
+
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea rows="4" placeholder="Your Message"></textarea>
+                        <button type="submit">Send</button>
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </body>
+
+    </html>
